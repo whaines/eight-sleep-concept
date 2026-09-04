@@ -1,0 +1,8 @@
+# Machine-specific: launch.json hard-codes a session scratchpad path
+.claude/
+
+# Abandoned SwiftUI attempt that predates the HTML prototype.
+# Still on disk — delete this line if you want it in the repo.
+EightSleepPrototype/
+
+.DS_Store
